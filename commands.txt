@@ -1,0 +1,37 @@
+# Git Commands Used in DevOps Git Basics
+
+1. git init
+   - Initializes a new local Git repository.
+
+2. git status
+   - Checks the current repository status.
+
+3. git add README.md version.txt
+   - Stages both project files.
+
+4. git commit -m "Initial commit: Add README and version file"
+   - Creates the first commit.
+
+5. git remote add origin REPOSITORY_URL
+   - Connects the local repository to GitHub.
+
+6. git remote -v
+   - Displays the configured remote repository.
+
+7. git branch -M main
+   - Renames the current branch to main.
+
+8. git push -u origin main
+   - Pushes the first commit to GitHub.
+
+9. git add version.txt
+   - Stages the updated version file.
+
+10. git commit -m "Update version to v1.0.1"
+    - Creates the second commit.
+
+11. git push origin main
+    - Pushes the second commit to GitHub.
+
+12. git log --oneline
+    - Displays the commit history in a short format.
